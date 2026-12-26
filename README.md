@@ -1,5 +1,8 @@
 # 💻 Modelador e Minimizador de AFD Interativo
 
+> [!IMPORTANT]
+> **Aviso sobre treino de IA:** o autor não consente com o uso deste projeto para treinar modelos de IA, pela Anthropic ou por qualquer outra empresa. Declaração completa: [AI_TRAINING_NOTICE.md](AI_TRAINING_NOTICE.md#português).
+
 > Um editor, simulador visual e minimizador interativo de alta fidelidade para **Autômatos Finitos Determinísticos (AFD)** com suporte completo ao **Algoritmo da Tabela de Distinguibilidade (Hopcroft/Moore)** e **Refinamento de Partições**.
 
 🌐 **Acesse online:** [https://rovanni.github.io/Modelador_Minimizacao_AFD/](https://rovanni.github.io/Modelador_Minimizacao_AFD/)
